@@ -14,8 +14,8 @@ Assignment 06 · *Software Design Patterns* (ShP-2216) · Astana IT University
 ![Tests](https://img.shields.io/badge/tests-40-brightgreen?style=flat-square)
 ![Double dispatch](https://img.shields.io/badge/instanceof-0-blue?style=flat-square)
 ![Report](https://img.shields.io/badge/report-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white)
-![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A6-Visitor?style=flat-square)
-![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A6-Visitor?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/adilzhandev/visitor-pattern-filesystem?style=flat-square)
+![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/visitor-pattern-filesystem?style=flat-square)
 
 [Quick start](#-quick-start) •
 [How it works](#-how-it-works) •
